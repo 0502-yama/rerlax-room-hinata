@@ -2,130 +2,91 @@
 <html lang="ja">
   <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Relax Room ひなた</title>
+    <meta name="viewport" content="width=device-width,inirial-scale=1.0">
+    <tittle>yama Web Design | Web制作ポートフォリオ</tittle>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <header class="site-header">
-      <div class="logo">Relax Room ひなた</div>
-      <p class="open-status" id="openStatus"></p>
-      <button class="menu-btn" id="menuBtn" aria-label="メニューを開く">&#9776;</button>
-      <nav class="site-nav" id="siteNav">
-        <a href="#menu">メニュー</a>
-        <a href="#news">お知らせ</a>
-        <a href="#access">アクセス</a>
-      </nav>
+      <div class="logo">yama Web Design</div>
     </header>
-    <section class="hero">
-      <img id="heroImg" src="hero.jpg" alt="Relax Room ひなた"> 
-      <div class="hero-text">
-        <h1>デスクワークで肩が凝る、そんなあなたへ</h1>
-        <p>駅から徒歩5分 / 10:00 - 20:00</p>
-      </div>
-      <button id = "prevBtn" class="slider-btn prev" aria-label="前の写真">&lt;</button>
-      <button id="nextBtn" class="slider-btn next" aria-label="次の写真">&gt;</button>
-      <div class="dots" id="dots"></div>
+  <section class="intro">
+    <h1>お店の魅力を伝えるホームページを作ります</h1>
+    <p>HTML・CSS・javaScriptで見やすく使いやすいお店のホームページを制作しています。</p>
+  </section>
+  <section class="works">
+    <h2>制作実績</h2>
+    <div class="cards">
+      <artcle class="card">
+        <img class="work-img" src="cafe.jpg" alt="Cafe ひだまりの店内">
+        <h3>Cafe ひだまり</h3>
+        <p>カフェのホームページ。メニューカードと人気ランキング、写真スライダーを実装しました</p>
+        <a class="work-link" href="https://0502-yama.github.io/cafe-hidamari/" target="_blank">サイトを見る</a>
+      </artcle>
+      <artcle class="card">
+        <img class="work-img" src="salon.jpg" alt="Cafe ひだまりの店内">
+        <h3>hair salon そよかぜ</h3>
+        <p>美容室のホームページ。ギャラリー、予約ボタン、お問い合わせフォーム、FAQを実装しました</p>
+        <a class="work-link" href="https://0502-yama.github.io/hair-salon-soyokaze/" target="_blank">サイトを見る</a>
+      </artcle>
+      <artcle class="card">
+        <img class="work-img" src="bakery.jpg" alt="Cafe ひだまりの店内">
+        <h3>焼きたてパン むぎの家</h3>
+        <p>パン屋さんのホームページ。メニューのタブ切り替えと、カート・注文スタイルを実装しました</p>
+        <a class="work-link" href="https://0502-yama.github.io/bakery-muginoie/" target="_blank">サイトを見る</a>
+      </artcle>
+      <artcle class="card">
+        <img class="work-img" src="hinata.jpg" alt="Relax Room ひなた">
+        <h3>Relax Room ひなた</h3>
+        <p>整体・リラクゼーションのお店サイト。お悩みに合わせたメニューのタブの切り替えと、時刻で変わる営業表示付き</p>
+        <a class="work-link" href="https://0502-yama.github.io/relax-room-hinata/" target="_blank">サイトを見る</a>
+      </artcle>
+    </div>
+  </section>
+  <section class="skills">
+    <h2>できること</h2>
+    <ul class="skill-list">
+      <li>スマホ対応（レスポンシブ）</li>
+      <li>ハンバーガーメニュー</li>
+      <li>写真スライダー・ギャラリー</li>
+      <li>お問い合わせフォーム・FAQ</li>
+      <li>メニューのタブ切り替え</li>
+      <li>カート・注文スタイル</li>
+    </ul>
+    <section class="flow" id="floe">
+      <h2>制作の流れ</h2>
+      <ol class="flow-list">
+       <li><strong>ご相談</strong>:InstagramのDMから、お店のことや作りたいページを教えてください</li>
+       <li><strong>お見積り</strong>:内容を確認して、料金と期間をご提案します。</li>
+       <li><strong>制作</strong>:写真や文章をいただきながら、ページを作ります。</li>
+       <li><strong>確認・修正</strong>:完成イメージをみていただき、直したいところを調整します</li>
+       <li><strong>公開</strong>:公開して、使い方や更新の相談にも対応します。</li>
+      </ol>
     </section>
-    <section id="menu">
-      <h2>おすすめメニュー</h2>
-      <div class="tabs">
-        <button class="tab-btn active" data-tab="all">すべて</button>
-        <button class="tab-btn" data-tab="kashi">疲れをほぐす</button>
-        <button class="tab-btn" data-tab="shoku">肩・腰ケア</button>
-        <button class="tab-btn" data-tab="kashi">頭を休める</button>
+    <section class="pricing" id="pricing">
+      <h2>料金の目安</h2>
+      <p>トライアル価格で受付中です。内容により変わりますので、まずはご相談ください。</p>
+      <article class="card">
+        <h3>小さな修正・追加</h3>
+        <p class="price">3,000円～</p>
+        <p>文字・写真の差し替え、ボタンやリンクの追加な土。</p>
+      </article>
+      <article class="card">
+        <h3>1ページ制作</h3>
+        <p class="price">20,000円～</p>
+        <p>おすすめ・トライアル価格。お店の紹介ページを１ページで。</p>
+      </article>
+      <article class="card">
+        <h3>お店サイト（3～5ページ）</h3>
+        <p class="price">50,000円～</p>
+        <p>メニュー、ギャラリー、お問い合わせまで含めた政策。</p>
+      </article>
       </div>
-      <div class="cards">
-        <article class="card" data-cat="shoku">
-          <img src="latte.jpg" alt="クロワッサン">
-          <div class="card-body">
-           <h3>全身ほぐし60分</h3>
-           <p>仕事の疲れを、頭から足先までゆっくりほぐします</p> 
-           <p class="price">¥4,500</p>
-           <a class="reserve-menu-btn" href="#contact">このメニューで予約する</a>
-          </div>
-        </article>
-        <!-- このcard をあと２つコピーして中身を変える-->
-        <article class="card" data-cat="shoku">
-          <img src="pancake.jpg" alt="天然酵母の食パン">
-          <div class="card-body">
-           <h3>肩・腰集中30分</h3>
-           <p>デスクワークの肩こり、介護の腰痛等に集中してケアします</p> 
-           <p class="price">¥2,800</p>
-           <a class="reserve-menu-btn" href="#contact">このメニューで予約する</a>
-          </div>
-        </article>
-        <article class="card" data-cat="kashi">
-          <img src="cake.jpg" alt="メロンパン">
-          <div class="card-body">
-           <h3>ヘッドリラックス40分</h3>
-           <p>頭と首まわりをほぐして、ほっとする時間を</p> 
-           <p class="price">¥3,500</p>
-           <a class="reserve-menu-btn" href="#contact">このメニューで予約する</a>
-          </div>
-        </article>
-      </div>
-        <section>
-          <h2>店内の雰囲気</h2>
-          <div class="gallery">
-            <img src="style1.jpg" alt="バゲット">
-            <img src="style2.jpg" alt="シナモンロール">
-            <img src="style3.jpg" alt="カレーパン">
-            <img src="style4.jpg" alt="パンの棚">
-          </div>
-        </section>
-        <section>
-          <h2>人気ランキング</h2>
-          <ol class="ranking">
-            <li>全身ほぐし60分<span>¥4,500</span></li>
-            <li>肩・腰集中30分<span>¥2,800</span></li>
-            <li>ヘッドリラックス40分<span>¥3,500</span></li>
-          </ol>
-        </section>
-        <section id="news">
-          <h2>お知らせ</h2>
-          <ul class="news">
-            <li><time>2026.12.01</time>  年末年始は12月30日から1月3日までお休みします</li>
-            <li><time>2026.11.15</time>  初めての方向け体験コースを始めました</li>
-          </ul>
-        </section>
-        <section id="access">
-          <h2>店舗情報</h2>
-          <table class="info">
-            <tr>
-              <th>住所</th>
-              <td>東京都○○区○○1-2-3</td>
-            </tr>
-            <tr>
-              <th>営業時間</th>
-              <td>10:00 - 20:00 （水曜定休）</td>
-            </tr>
-            <tr>
-              <th>電話</th>
-              <td>03-0000-0000</td>
-            </tr>
-          </table>
-          <iframe class="map" src="https://maps.google.com/maps?q=東京駅&output=embed" loading="lazy"></iframe>
-          <a class="reserve-btn" href="tel:03-0000-0000">電話で予約する</a>
-        </section>
     </section>
-    <section id="faq">
-      <h2>よくある質問</h2>
-      <details class="faq-item">
-        <summary>予約は必要ですか？</summary>
-        <p>ご予約優先です。お電話またはお問い合わせフォームからご連絡ください</p>
-      </details>
-      <details class="faq-item">
-        <summary>駐車場はありますか？</summary>
-        <p>店舗前に２台分の駐車スペースがあります。</p>
-      </details>
-      <details class="faq-item">
-        <summary>クレジットカードは使えますか？</summary>
-        <p>各種クレジットカードと電子マネーがご利用いただけます。</p>
-      </details>
-    </section>
-    <section id="contact">
+    <section class="contact" id="contact">
       <h2>お問い合わせ</h2>
+      <p>ホームページ制作のご相談は、InstagramのDMからお気軽にどうぞ。</p>
+      <a class="dm-btn" href="https://www.instagram.com/shantiangongshi92/" target="_blank">InstagramのDMで相談する</a>
       <form class="contact-form" action="#" method="post">
         <label>お名前
           <input type="text" name="name" required>
@@ -133,181 +94,15 @@
         <label>メールアドレス
           <input type="email" name="email" required>
         </label>
-        <label>お問い合わせ内容
-        <textarea name="message" rows="5" required></textarea>
+        <label>ご相談内容
+          <textarea neme="message" rows="5" required></textarea>
         </label>
         <button type="submit" class="submit-btn">送信する</button>
       </form>
     </section>
     <footer class="site-footer">
-      <p>© 2026 Relax Room ひなた</p>
-    </footer> 
-    <div class="lightbox" id="lightbox">
-      <img id="lightboxImg" src="" alt="大きく表示した写真">
-    </div>
-    <button id="toTop" class="to-top" aria-label="トップへ戻る">&uarr;</button>
-    <script>
-      const menuBtn = document.getElementById('menuBtn');
-      const siteNav = document.getElementById('siteNav');
-      menuBtn.addEventListener('click', function () {
-        siteNav.classList.toggle('open');
-        if(siteNav.classList.contains('open')) {
-          menuBtn.innerHTML = '&times;';
-        } else {
-          menuBtn.innerHTML = '&#9776;';
-        } 
-      });
-      const fadeEls = document.querySelectorAll('section');
-      fadeEls.forEach(function(el) {
-        el.classList.add('fade-up');
-      });
-      const observer = new IntersectionObserver(function(entries) {
-        entries.forEach(function(entry) {
-          if(entry.isIntersecting) {
-            entry.target.classList.add('show');
-          }
-        });
-      });
-      fadeEls.forEach(function(el) {
-        observer.observe(el);
-      });
-      const toTop = document.getElementById('toTop');
-      window.addEventListener(`scroll`,function (){
-        if(window.scrollY > 300){
-          toTop.classList.add(`show`);
-        }
-        else {
-          toTop.classList.remove(`show`);
-        }
-      });
-      toTop.addEventListener(`click`,function(){
-        window.scrollTo({ top: 0,behavior: `smooth`});
-      });
-      const heroImg = document.getElementById(`heroImg`);
-      const heroPhotos = [`hero.jpg`, `style1.jpg`,`style2.jpg`,`style3.jpg`];
-      let heroIndex = 0;
-      const dots = document.getElementById(`dots`);
-      heroPhotos.forEach(function(photo, i){
-        const dot = document.createElement(`button`);
-        dot.className =`dot`;
-        if(i === 0){
-          dot.classList.add(`active`);
-        }
-        dot.addEventListener(`click`,function(){
-          showPhoto(i);
-        });
-        dots.appendChild(dot);
-      });
-      function updateDots(){
-        const allDots = dots.querySelectorAll(`.dot`);
-        allDots.forEach(function(dot,i){
-          if(i === heroIndex){
-            dot.classList.add(`active`);
-          }
-          else{
-            dot.classList.remove(`active`);
-          }
-        });
-      }
-      function showPhoto(index) {
-        heroIndex =(index + heroPhotos.length) % heroPhotos.length;
-        heroImg.classList.add(`fading`);
-        setTimeout(function(){
-          heroImg.src = heroPhotos[heroIndex];
-          heroImg.classList.remove(`fading`);
-          updateDots();
-        },800);
-      }
-      document.getElementById(`prevBtn`).addEventListener(`click`, function(){
-        showPhoto(heroIndex - 1);
-      });
-      document.getElementById(`nextBtn`).addEventListener(`click`,function(){
-        showPhoto(heroIndex + 1);
-      });
-      setInterval(function(){
-        showPhoto(heroIndex + 1);      
-      },4000);
-      const lightbox = document.getElementById(`lightbox`);
-      const lightboxImg = document.getElementById(`lightboxImg`);
-      const galleryImgs = document.querySelectorAll(`.gallery img`);
-      galleryImgs.forEach(function(img){
-        img.addEventListener(`click` , function(){
-          lightboxImg.src = img.src;
-          lightbox.classList.add(`open`);
-        });
-      });
-      lightbox.addEventListener(`click` , function(){
-        lightbox.classList.remove(`open`);
-      });
-      const tabBtns = document.querySelectorAll(`.tab-btn`);
-      const menuCards = document.querySelectorAll(`.card`);
-      tabBtns.forEach(function(btn){
-        btn.addEventListener(`click` , function(){
-        tabBtns.forEach(function (b){
-         b.classList.remove(`active`);
-        });
-        btn.classList.add(`active`);
-        const target = btn.dataset.tab;
-        menuCards.forEach(function(card){
-          if(target === `all` || card.dataset.cat === target){
-            card.classList.remove(`hide`);
-            } else {
-             card.classList.add(`hide`);
-            }
-          });
-        });
-      });
-      const cartList = document.getElementById(`cartList`);
-      const cartTotal = document.getElementById(`cartTotal`);
-      let cart = {};
-      let total = 0;
-      function renderCart(){
-        cartList.innerHTML = ``;
-        total = 0;
-        Object.keys(cart).forEach(function(name){
-          const item = cart[name];
-          total = total + item.price * item.qty;
-          const li = document.createElement(`li`);
-          li.innerHTML = `<span>` + name + `x` + item.qty + `</span><span>¥` + (item.price * item.qty) +`</span>`;
-          const delBtn = document.createElement(`button`);
-          delBtn.className = `del-btn`;
-          delBtn.textContent =`削除`;
-          delBtn.addEventListener(`click`,function(){
-            delete cart[name];
-            renderCart();
-          });
-          li.appendChild(delBtn);
-          cartList.appendChild(li);
-        });
-        cartTotal.textContent = `¥` + total;
-      }
-        document.querySelectorAll(`.add-btn`).forEach(function(btn){
-        btn.addEventListener(`click`,function(){
-        const name = btn.dataset.name;
-        const price = Number(btn.dataset.price);
-        if(cart[name]){
-         cart[name].qty = cart[name].qty + 1;
-        } else {
-         cart[name] = {price: price,qty: 1};
-        }
-         renderCart();
-        });
-      });
-        document.getElementById(`orderBtn`).addEventListener(`click`,function(){
-        const msg = document.getElementById(`orderMsg`);
-        if(total === 0){
-        msg.textContent = `カートにパンを入れてください🍞`;
-        } else {
-         msg.textContent = `ご注文ありがとうございます！合計 ¥` + total + ` です🍞`;
-        }
-         });
-        const openStatus = document.getElementById(`openStatus`);
-        const hour = new Date().getHours();
-        if(hour >= 10 && hour < 20) {
-          openStatus.textContent = `ただいま営業中です`;
-        } else {
-          openStatus.textContent = `本日の営業は終了しました`;
-        }
-    </script>
+      <p>© 2026 Yama Web Design</p>
+    </footer>
+  </section>
   </body>
-      
+</html>
